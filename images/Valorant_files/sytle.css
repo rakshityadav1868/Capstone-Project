@@ -1,0 +1,21 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.logo {
+  width: 68.57px;
+  height: 40px;
+  margin-left: 30px;
+  margin-top: 5px;
+}
+.navbar {
+  background-color: rgb(0, 11, 40);
+}
+.navnews {
+  color: white;
+  margin-bottom: 30px;
+}
+.navsupport {
+  color: white;
+}
