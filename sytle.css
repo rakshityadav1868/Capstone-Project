@@ -6,6 +6,7 @@
 body {
   padding: 0px;
   margin: 0px;
+  background-color: rgb(237, 232, 225);
 }
 
 .logo {
@@ -15,7 +16,7 @@ body {
   margin-top: 5px;
 }
 .navbar {
-  background-color: rgb(22, 18, 31);
+  background-color: rgb(17, 17, 17);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -24,7 +25,7 @@ body {
 }
 .navstart {
   display: flex;
-  justify-self: center;
+  justify-content: center;
   align-items: center;
   gap: 30px;
 }
@@ -111,9 +112,93 @@ body {
 }
 .Announcements1 {
   color: rgb(255, 70, 85);
-  font-family: "DIN Next W1G Black";
+  font-family: "dinnext";
   margin-left: 200px;
   margin-right: 20px;
   text-transform: uppercase;
-  font-weight: 400;
+}
+
+@font-face {
+  font-family: "dinnext";
+  src: url("dinnextw1g_heavyitalic.otf");
+}
+.newscontent1 {
+  margin-left: 200px;
+  font-family: "dinnext";
+
+  font-size: 25px;
+  font-weight: 100;
+}
+.newscontent {
+  margin-top: 10px;
+  width: 600px;
+}
+.newscontent10 {
+  font-family: "dinnext";
+  font-size: 25px;
+  font-weight: 100;
+  margin-left: 200px;
+}
+@font-face {
+  font-family: "dinnextsimple";
+  src: url(dinnextw1g_lightitalic.otf);
+}
+.newscontent12 {
+  font-family: "dinnextsimple";
+  margin-left: 200px;
+}
+.newscontentmain {
+  margin-top: 10px;
+}
+
+/* .firstnewscomplete img:hover {
+  transform: scale(1.5);
+} */
+.newagentimage {
+  max-width: 100%;
+  height: 630px;
+  margin-top: 100px;
+}
+.image-container {
+  display: inline-block;
+  position: relative;
+  width: 100%;
+}
+@font-face {
+  font-family: "tungstenbold";
+  src: url(FontsFree-Net-Tungsten-Bold.ttf);
+}
+.newagenttext {
+  position: absolute;
+  bottom: 330px;
+  left: 950px;
+  color: rgb(237, 232, 225);
+  font-size: 120px;
+  font-family: "tungstenbold";
+}
+.wearevalorantbg {
+  width: 100%;
+  height: 640px;
+}
+.wearevalorantbgcontainer {
+  position: relative;
+  width: 100%;
+}
+
+.wearevalorantbgtext {
+  position: absolute;
+  font-family: "tungstenbold";
+  font-size: 112px;
+  font-weight: 100;
+  left: 200px;
+  top: 130px;
+  color: rgb(15, 25, 35);
+}
+
+.wearevalorantbgvideo {
+  width: 720px;
+  height: 405px;
+  position: absolute;
+  bottom: 150px;
+  right: 150px;
 }
